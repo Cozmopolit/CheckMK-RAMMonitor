@@ -1,0 +1,7 @@
+{
+  "outputPath": "\\\\fileserver\\monitoring$\\ram-usage",
+  "localFallbackPath": "C:\\ProgramData\\CheckMK-RAMMonitor\\fallback",
+  "minRamMB": 1024,
+  "minTopEntries": 5
+}
+

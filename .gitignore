@@ -1,0 +1,12 @@
+# Legacy prototypes
+legacy-PoC/
+
+# PowerShell
+*.ps1xml
+
+# JSON config files (contain environment-specific paths)
+RAMMonitor.appsettings.json
+
+# Local test artifacts
+*.log
+
