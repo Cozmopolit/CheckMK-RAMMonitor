@@ -70,7 +70,7 @@ try {
     Get-Process | ForEach-Object {
         $processData += [PSCustomObject]@{
             ProcessName   = $_.ProcessName
-            Owner         = $null
+            Owner         = "UNKNOWN"
             WorkingSetMB  = [math]::Round($_.WorkingSet64 / 1MB, 1)
         }
     }

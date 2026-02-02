@@ -52,7 +52,7 @@ Das Script schreibt JSON-Dateien mit folgendem Format:
       "User": "DOMAIN\\mueller.hans",
       "ProcessName": "chrome.exe",
       "Instances": 47,
-      "TotalRamMB": 3280
+      "TotalRamMB": 3280.4
     }
   ]
 }

@@ -52,9 +52,9 @@ Pro Ausführung wird eine Datei geschrieben:
 
 | Feld | Typ | Beschreibung |
 |------|-----|--------------|
-| `totalMB` | int | Gesamter physischer RAM in MB |
-| `usedMB` | int | Belegter RAM in MB |
-| `freeMB` | int | Freier RAM in MB |
+| `totalMB` | float | Gesamter physischer RAM in MB |
+| `usedMB` | float | Belegter RAM in MB |
+| `freeMB` | float | Freier RAM in MB |
 | `usedPercent` | float | Auslastung in Prozent |
 
 ### processes[]

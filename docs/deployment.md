@@ -2,7 +2,8 @@
 
 ## Übersicht
 
-Beide Dateien aus `deploy/` in den CheckMK Local-Ordner kopieren:
+Beide Dateien aus `deploy/` in den CheckMK Local-Ordner kopieren.
+`RAMMonitor.appsettings.example.json` dabei umbenennen zu `RAMMonitor.appsettings.json`:
 
 ```
 C:\ProgramData\checkmk\agent\local\300\
